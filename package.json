@@ -1,0 +1,10 @@
+{
+  "name": "alloc-checker",
+  "type": "module",
+  "scripts": {
+    "check": "node index.js"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}
